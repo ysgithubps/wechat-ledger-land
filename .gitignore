@@ -1,0 +1,29 @@
+# ===== 本地私有配置（不要上传）=====
+# 含后端域名 / 服务器 IP / 测试用户标识，模板见 miniprogram/utils/config.example.js
+miniprogram/utils/config.js
+
+# 微信开发者工具的本地个人设置（内含本机调试开关）
+project.private.config.json
+
+# ===== 依赖与构建产物 =====
+node_modules/
+miniprogram_npm/
+dist/
+*.log
+
+# ===== 系统 / 编辑器 =====
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+
+# ===== AI 助手本地记忆 / 草稿 =====
+.workbuddy/
+tmp_*.cjs
+tmp_*.js
+
+# ===== 本地备份 =====
+backup/
+*.bak

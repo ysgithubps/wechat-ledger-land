@@ -1,0 +1,20 @@
+.amount-row {
+  display: flex;
+  gap: 12rpx;
+}
+
+.amount-input {
+  flex: 1;
+}
+
+.sign-btn {
+  width: 88rpx;
+  background: #fdeaea;
+  color: #d93025;
+  font-weight: 700;
+}
+
+.sign-negative {
+  background: #e6f6ec;
+  color: #14804a;
+}

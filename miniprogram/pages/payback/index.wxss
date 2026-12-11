@@ -1,0 +1,137 @@
+.count-card {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8rpx;
+}
+
+.count-item {
+  text-align: center;
+}
+
+.count-value {
+  display: block;
+  font-size: 38rpx;
+  font-weight: 700;
+}
+
+.count-value.green { color: #14804a; }
+.count-value.red { color: #d93025; }
+.count-value.gray { color: #8a94a6; }
+
+.count-label {
+  font-size: 22rpx;
+  color: #7b8794;
+}
+
+.list-divider {
+  display: flex;
+  align-items: center;
+  margin: 8rpx 0 16rpx;
+}
+
+.list-divider-text {
+  font-size: 22rpx;
+  color: #98a2b3;
+  flex-shrink: 0;
+}
+
+.list-divider-line {
+  flex: 1;
+  height: 1rpx;
+  background: #e3e8ef;
+  margin-left: 14rpx;
+}
+
+.payback-card.is-retired {
+  background: #f7f8fa;
+  border: 1rpx solid #eaeef3;
+  box-shadow: none;
+}
+
+.payback-card.is-retired .payback-title {
+  color: #8a94a6;
+  font-weight: 500;
+}
+
+.payback-card.is-retired .muted,
+.payback-card.is-retired .grid-label {
+  color: #9aa4b2;
+}
+
+.payback-card.is-retired .house-badge {
+  background: #eaeef3;
+  color: #7b8794;
+}
+
+.payback-card.is-retired .grid-item {
+  background: #f1f3f6;
+}
+
+.payback-card.is-retired .grid-value {
+  color: #8a94a6;
+}
+
+.payback-card.is-retired .progress-fill,
+.payback-card.is-retired .progress-fill.done {
+  background: #c3cad4;
+}
+
+.payback-title {
+  font-size: 30rpx;
+  font-weight: 600;
+  margin-bottom: 6rpx;
+}
+
+.badges {
+  display: flex;
+  flex-direction: column;
+  gap: 8rpx;
+  align-items: flex-end;
+}
+
+.progress-track {
+  height: 20rpx;
+  background: #eef1f5;
+  border-radius: 999rpx;
+  margin: 22rpx 0 10rpx;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: #e8a33d;
+  border-radius: 999rpx;
+}
+
+.progress-fill.done {
+  background: #3aa76d;
+}
+
+.payback-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12rpx;
+  margin-top: 18rpx;
+}
+
+.grid-item {
+  background: #f7f9fc;
+  border-radius: 10rpx;
+  padding: 14rpx;
+}
+
+.grid-label {
+  display: block;
+  font-size: 22rpx;
+  color: #7b8794;
+  margin-bottom: 6rpx;
+}
+
+.grid-value {
+  font-size: 26rpx;
+  font-weight: 600;
+  word-break: break-all;
+}
+
+.grid-value.positive { color: #14804a; }
+.grid-value.negative { color: #d93025; }

@@ -1,0 +1,13 @@
+.invite-page {
+  padding-top: 80rpx;
+}
+
+.invite-line {
+  margin-bottom: 12rpx;
+}
+
+.invite-name {
+  font-size: 36rpx;
+  font-weight: 700;
+  margin-bottom: 40rpx;
+}

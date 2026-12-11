@@ -1,0 +1,233 @@
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16rpx;
+  margin-bottom: 20rpx;
+}
+
+.stat-card {
+  background: #ffffff;
+  border-radius: 12rpx;
+  padding: 22rpx;
+  box-shadow: 0 2rpx 10rpx rgba(31, 45, 61, 0.05);
+}
+
+.stat-label {
+  font-size: 24rpx;
+  color: #7b8794;
+  margin-bottom: 10rpx;
+}
+
+.stat-value {
+  font-size: 30rpx;
+  font-weight: 600;
+  word-break: break-all;
+}
+
+.stat-value.blue { color: #1668dc; }
+.stat-value.green { color: #14804a; }
+.stat-value.red { color: #d93025; }
+
+.year-picker {
+  background: #eef3fc;
+  color: #1668dc;
+  padding: 8rpx 20rpx;
+  border-radius: 999rpx;
+  font-size: 26rpx;
+}
+
+.legend {
+  display: flex;
+  gap: 28rpx;
+  margin-bottom: 18rpx;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  font-size: 24rpx;
+  color: #5b6675;
+}
+
+.dot {
+  width: 18rpx;
+  height: 18rpx;
+  border-radius: 6rpx;
+  margin-right: 8rpx;
+}
+
+.dot-income { background: #3aa76d; }
+.dot-profit { background: #1668dc; }
+
+.bar-row {
+  display: flex;
+  align-items: center;
+  margin-bottom: 14rpx;
+}
+
+.bar-label {
+  width: 70rpx;
+  font-size: 24rpx;
+  color: #5b6675;
+}
+
+.bar-track {
+  flex: 1;
+  height: 26rpx;
+  background: #eef1f5;
+  border-radius: 8rpx;
+  overflow: hidden;
+  display: flex;
+  gap: 4rpx;
+}
+
+.bar-income {
+  height: 100%;
+  background: #3aa76d;
+  min-width: 2%;
+}
+
+.bar-profit {
+  height: 100%;
+  background: #1668dc;
+  min-width: 2%;
+}
+
+.bar-profit.negative {
+  background: #d93025;
+}
+
+.bar-value {
+  width: 150rpx;
+  text-align: right;
+  font-size: 22rpx;
+  color: #1f2d3d;
+}
+
+.progress-item {
+  margin-bottom: 24rpx;
+}
+
+.progress-item.is-retired {
+  background: #f7f8fa;
+  border: 1rpx solid #eaeef3;
+  border-radius: 10rpx;
+  padding: 18rpx 20rpx;
+  margin-bottom: 16rpx;
+}
+
+.progress-name-wrap {
+  display: flex;
+  align-items: center;
+  flex: 1;
+  min-width: 0;
+  margin-right: 12rpx;
+}
+
+.progress-name {
+  font-size: 28rpx;
+  font-weight: 600;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.progress-item.is-retired .progress-name {
+  color: #8a94a6;
+  font-weight: 500;
+}
+
+.progress-tag {
+  margin-left: 10rpx;
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+
+.progress-badge {
+  flex-shrink: 0;
+}
+
+.rent-line {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  margin-top: 10rpx;
+}
+
+.rent-line-key {
+  font-size: 22rpx;
+  color: #7b8794;
+  margin-right: 8rpx;
+}
+
+.rent-line-val {
+  font-size: 26rpx;
+  font-weight: 600;
+  color: #1668dc;
+}
+
+.rent-line-val.is-zero {
+  color: #b0b8c4;
+  font-weight: 500;
+}
+
+.rent-line-sub {
+  font-size: 22rpx;
+  color: #a0a9b8;
+  margin-left: 12rpx;
+}
+
+.progress-item.is-retired .rent-line-val {
+  color: #8a94a6;
+}
+
+.progress-divider {
+  display: flex;
+  align-items: center;
+  margin: 10rpx 0 18rpx;
+}
+
+.progress-divider-line {
+  flex: 1;
+  height: 1rpx;
+  background: #e3e8ef;
+  margin-left: 14rpx;
+}
+
+.progress-divider-text {
+  font-size: 22rpx;
+  color: #98a2b3;
+  flex-shrink: 0;
+}
+
+.progress-track {
+  height: 18rpx;
+  background: #eef1f5;
+  border-radius: 999rpx;
+  margin: 12rpx 0 8rpx;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #1668dc, #3aa76d);
+  border-radius: 999rpx;
+}
+
+.progress-fill.is-retired {
+  background: #c3cad4;
+}
+
+.progress-item.is-retired .muted {
+  color: #9aa4b2;
+}
+
+.quick-actions {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16rpx;
+}
+
+.actions {
+  margin-top: 20rpx;
+}

@@ -1,0 +1,18 @@
+.env-line {
+  font-size: 28rpx;
+  margin-bottom: 10rpx;
+}
+
+.count-line {
+  font-size: 26rpx;
+  color: #4a5768;
+  margin-bottom: 12rpx;
+}
+
+.action-btn {
+  margin-bottom: 18rpx;
+}
+
+.note {
+  margin-top: 6rpx;
+}

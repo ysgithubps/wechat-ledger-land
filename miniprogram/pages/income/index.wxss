@@ -1,0 +1,79 @@
+.filter-bar {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16rpx;
+  margin-bottom: 20rpx;
+}
+
+.filter-picker {
+  background: #ffffff;
+  border-radius: 12rpx;
+  padding: 18rpx 22rpx;
+  box-shadow: 0 2rpx 10rpx rgba(31, 45, 61, 0.05);
+}
+
+.filter-value {
+  font-size: 26rpx;
+  color: #1f2d3d;
+}
+
+.total-card {
+  background: #1668dc;
+  color: #ffffff;
+}
+
+.total-label {
+  font-size: 24rpx;
+  opacity: 0.85;
+  margin-bottom: 8rpx;
+}
+
+.total-value {
+  font-size: 44rpx;
+  font-weight: 700;
+  margin-bottom: 6rpx;
+}
+
+.total-card .muted {
+  color: rgba(255, 255, 255, 0.75);
+}
+
+.record-card {
+  position: relative;
+}
+
+.record-title {
+  font-size: 30rpx;
+  font-weight: 600;
+}
+
+.record-total {
+  font-size: 32rpx;
+  font-weight: 700;
+}
+
+.record-total.positive {
+  color: #14804a;
+}
+
+.record-total.negative {
+  color: #d93025;
+}
+
+.record-detail {
+  display: flex;
+  gap: 32rpx;
+  margin-top: 14rpx;
+  font-size: 26rpx;
+  color: #4a5768;
+}
+
+.record-notes {
+  margin-top: 10rpx;
+}
+
+.record-card .btn-danger {
+  position: absolute;
+  right: 20rpx;
+  bottom: 18rpx;
+}

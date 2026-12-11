@@ -1,0 +1,45 @@
+<view class="page">
+  <view wx:if="{{loading}}" class="loading">正在读取云端数据...</view>
+  <view class="toolbar">
+    <view class="section-title">共 {{total}} 套房源<text wx:if="{{retiredCount > 0}}" class="title-note">（含已退租 {{retiredCount}} 套）</text></view>
+    <button class="btn btn-primary btn-sm" bindtap="onAdd">新增房源</button>
+  </view>
+
+  <view wx:if="{{houses.length === 0}}" class="card">
+    <view class="empty">还没有房源，点右上角新增。</view>
+  </view>
+
+  <block wx:for="{{houses}}" wx:key="id">
+    <view wx:if="{{item.showDivider}}" class="list-divider">
+      <text class="list-divider-text">已退租房源 · {{retiredCount}} 套</text>
+      <view class="list-divider-line"></view>
+    </view>
+    <view class="card {{item.cardClass}}" data-id="{{item.id}}" bindtap="onTap">
+      <view class="row between">
+        <view>
+          <view class="house-name">{{item.name}}</view>
+          <view class="muted">{{item.id}} · {{item.layout}}</view>
+        </view>
+        <text class="badge {{item.badgeClass}}">{{item.status}}</text>
+      </view>
+      <view class="house-meta">
+        <view class="meta-item">
+          <text class="meta-label">装修投入</text>
+          <text class="meta-value">{{item.investmentText}}</text>
+        </view>
+        <view class="meta-item">
+          <text class="meta-label">累计利润</text>
+          <text class="meta-value">{{item.profitText}}</text>
+        </view>
+        <view class="meta-item">
+          <text class="meta-label">回本进度</text>
+          <text class="meta-value">{{item.progressText}}</text>
+        </view>
+      </view>
+      <view class="row between house-foot">
+        <text class="muted">{{item.address}}</text>
+        <button class="btn btn-danger btn-sm" data-doc="{{item.docId}}" data-id="{{item.id}}" catchtap="onDelete">删除</button>
+      </view>
+    </view>
+  </block>
+</view>

@@ -1,0 +1,13 @@
+<view class="page invite-page">
+  <view wx:if="{{loading}}" class="loading">正在加载邀请...</view>
+
+  <view class="card" wx:elif="{{preview}}">
+    <view class="section-title">协作邀请</view>
+    <view wx:if="{{preview.valid}}">
+      <view class="invite-line">{{preview.inviterNickname || '好友'}} 邀请你共同管理</view>
+      <view class="invite-name">{{preview.workspaceName}}</view>
+      <button class="btn btn-primary btn-block" bindtap="onJoin" loading="{{joining}}">确认加入</button>
+    </view>
+    <view wx:else class="muted">{{preview.message || '邀请无效'}}</view>
+  </view>
+</view>

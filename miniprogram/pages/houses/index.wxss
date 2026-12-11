@@ -1,0 +1,107 @@
+.house-card {
+  padding: 26rpx;
+}
+
+.title-note {
+  font-size: 22rpx;
+  font-weight: 400;
+  color: #98a2b3;
+}
+
+.list-divider {
+  display: flex;
+  align-items: center;
+  margin: 8rpx 0 16rpx;
+}
+
+.list-divider-text {
+  font-size: 22rpx;
+  color: #98a2b3;
+  flex-shrink: 0;
+}
+
+.list-divider-line {
+  flex: 1;
+  height: 1rpx;
+  background: #e3e8ef;
+  margin-left: 14rpx;
+}
+
+.house-card.is-retired {
+  background: #f7f8fa;
+  border: 1rpx solid #eaeef3;
+  box-shadow: none;
+}
+
+.house-card.is-retired .house-name {
+  color: #8a94a6;
+  font-weight: 500;
+}
+
+.house-card.is-retired .muted {
+  color: #9aa4b2;
+}
+
+.house-card.is-retired .meta-item {
+  background: #f1f3f6;
+}
+
+.house-card.is-retired .meta-label {
+  color: #9aa4b2;
+}
+
+.house-card.is-retired .meta-value {
+  color: #8a94a6;
+}
+
+.house-card.is-retired .badge-red {
+  background: #eaeef3;
+  color: #7b8794;
+}
+
+.house-card.is-retired .house-foot {
+  border-top-color: #e6eaf0;
+}
+
+.house-card.is-retired .btn-danger {
+  background: #eef1f5;
+  color: #8a94a6;
+}
+
+.house-name {
+  font-size: 32rpx;
+  font-weight: 600;
+  margin-bottom: 6rpx;
+}
+
+.house-meta {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12rpx;
+  margin: 22rpx 0;
+}
+
+.meta-item {
+  background: #f7f9fc;
+  border-radius: 10rpx;
+  padding: 14rpx;
+}
+
+.meta-label {
+  display: block;
+  font-size: 22rpx;
+  color: #7b8794;
+  margin-bottom: 6rpx;
+}
+
+.meta-value {
+  font-size: 26rpx;
+  font-weight: 600;
+  color: #1f2d3d;
+  word-break: break-all;
+}
+
+.house-foot {
+  padding-top: 16rpx;
+  border-top: 1rpx solid #eef1f5;
+}

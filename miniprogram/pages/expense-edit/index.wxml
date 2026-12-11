@@ -1,0 +1,42 @@
+<view class="page">
+  <view class="card">
+    <view class="field">
+      <text class="label">年月</text>
+      <picker mode="date" fields="month" value="{{month}}" bindchange="onMonthChange">
+        <view class="picker-value">{{month}}</view>
+      </picker>
+    </view>
+    <view class="field">
+      <text class="label">房源</text>
+      <picker mode="selector" range="{{houses}}" range-key="name" value="{{houseIndex}}" bindchange="onHouseChange">
+        <view class="picker-value">{{houses[houseIndex] ? houses[houseIndex].name : '请选择房源'}}</view>
+      </picker>
+      <view wx:if="{{currentHouseRetired}}" class="field-hint warning">该房源已退租，仅可修改原有支出记录</view>
+      <view wx:elif="{{presetMissing}}" class="field-hint warning">带入的房源已退租，不可录入支出，请重新选择房源</view>
+      <view wx:elif="{{houses.length === 0}}" class="field-hint warning">暂无可录入的房源，请先在「管房源」添加或调整房源状态</view>
+      <view wx:elif="{{hiddenRetiredCount > 0}}" class="field-hint">已退租房源不可录入支出，已隐藏 {{hiddenRetiredCount}} 套</view>
+    </view>
+    <view class="field">
+      <text class="label">支出类型</text>
+      <picker mode="selector" range="{{categoryOptions}}" value="{{categoryIndex}}" bindchange="onCategoryChange">
+        <view class="picker-value">{{categoryOptions[categoryIndex]}}</view>
+      </picker>
+    </view>
+    <view class="field" wx:if="{{categoryOptions[categoryIndex] === '自定义'}}">
+      <text class="label">自定义类型</text>
+      <input class="input" value="{{customCategory}}" data-field="customCategory" bindinput="onField" placeholder="填写支出类型" />
+    </view>
+    <view class="field">
+      <text class="label">金额</text>
+      <view class="amount-row">
+        <input class="input amount-input" type="digit" value="{{amountValue}}" data-field="amountValue" bindinput="onField" placeholder="0" />
+        <button class="btn btn-sm sign-btn {{amountSign ? 'sign-negative' : ''}}" bindtap="onToggleSign">{{amountSign ? '-' : '+'}}</button>
+      </view>
+    </view>
+    <view class="field">
+      <text class="label">备注</text>
+      <textarea class="textarea" value="{{notes}}" data-field="notes" bindinput="onField" placeholder="例如 每月固定物业" />
+    </view>
+    <button class="btn btn-primary btn-block" bindtap="onSave">保存支出</button>
+  </view>
+</view>

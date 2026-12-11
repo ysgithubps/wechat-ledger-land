@@ -1,0 +1,58 @@
+.profile-card {
+  background: linear-gradient(135deg, #1668dc, #2f86f0);
+  color: #ffffff;
+}
+
+.profile-title {
+  font-size: 36rpx;
+  font-weight: 700;
+  margin-bottom: 8rpx;
+}
+
+.profile-card .muted {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.count-card {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12rpx;
+}
+
+.count-item {
+  text-align: center;
+}
+
+.count-value {
+  display: block;
+  font-size: 40rpx;
+  font-weight: 700;
+  color: #1668dc;
+}
+
+.count-label {
+  font-size: 24rpx;
+  color: #7b8794;
+}
+
+.menu-card {
+  padding: 0 24rpx;
+}
+
+.menu-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 28rpx 0;
+  border-bottom: 1rpx solid #eef1f5;
+  font-size: 30rpx;
+}
+
+.menu-item:last-child {
+  border-bottom: none;
+}
+
+.arrow {
+  color: #b3bcc9;
+  font-size: 34rpx;
+}

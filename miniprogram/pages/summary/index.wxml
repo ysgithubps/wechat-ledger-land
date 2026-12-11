@@ -1,0 +1,64 @@
+<view class="page">
+  <view wx:if="{{loading}}" class="loading">正在读取云端数据...</view>
+  <view class="seg mode-seg">
+    <view class="seg-item {{mode === 'month' ? 'active' : ''}}" data-mode="month" bindtap="onModeChange">月度汇总</view>
+    <view class="seg-item {{mode === 'year' ? 'active' : ''}}" data-mode="year" bindtap="onModeChange">年度汇总</view>
+  </view>
+
+  <view class="filter-bar">
+    <picker wx:if="{{mode === 'month'}}" class="filter-picker" mode="selector" range="{{monthOptions}}" value="{{monthIndex}}" bindchange="onMonthChange">
+      <view class="filter-value">{{monthOptions[monthIndex]}}</view>
+    </picker>
+    <picker wx:else class="filter-picker" mode="selector" range="{{yearOptions}}" value="{{yearIndex}}" bindchange="onYearChange">
+      <view class="filter-value">{{yearOptions[yearIndex]}}</view>
+    </picker>
+    <picker class="filter-picker" mode="selector" range="{{houseOptions}}" value="{{houseIndex}}" bindchange="onHouseChange">
+      <view class="filter-value">{{houseOptions[houseIndex]}}</view>
+    </picker>
+  </view>
+
+  <view class="card totals-card">
+    <view class="total-item">
+      <text class="total-label">收入</text>
+      <text class="total-value income">{{incomeText}}</text>
+    </view>
+    <view class="total-item">
+      <text class="total-label">支出</text>
+      <text class="total-value expense">{{expenseText}}</text>
+    </view>
+    <view class="total-item">
+      <text class="total-label">利润</text>
+      <text class="total-value profit">{{profitText}}</text>
+    </view>
+  </view>
+
+  <view class="section-title">筛选结果 · {{count}} 条</view>
+  <view wx:if="{{rows.length === 0}}" class="card">
+    <view class="empty">暂无汇总数据</view>
+  </view>
+
+  <view class="card summary-card" wx:for="{{rows}}" wx:key="key">
+    <view class="row between">
+      <view>
+        <view class="summary-title">{{item.houseName}}</view>
+        <view class="muted">{{item.period}}</view>
+      </view>
+      <text class="badge {{item.badgeClass}}">{{item.status}}</text>
+    </view>
+    <view class="summary-grid">
+      <view class="grid-item"><text class="grid-label">收入</text><text class="grid-value income">{{item.incomeText}}</text></view>
+      <view class="grid-item"><text class="grid-label">支出</text><text class="grid-value expense">{{item.expenseText}}</text></view>
+      <view class="grid-item"><text class="grid-label">利润</text><text class="grid-value {{item.profitClass}}">{{item.profitText}}</text></view>
+      <view class="grid-item"><text class="grid-label">累计</text><text class="grid-value">{{item.cumulativeText}}</text></view>
+      <view class="grid-item"><text class="grid-label">回本进度</text><text class="grid-value">{{item.progressText}}</text></view>
+    </view>
+  </view>
+
+  <view wx:if="{{allRows.length > 0}}" class="card">
+    <view class="section-title">全房源{{mode === 'month' ? '月' : '年'}}收入汇总</view>
+    <view class="all-row" wx:for="{{allRows}}" wx:key="key">
+      <text>{{item.period}}</text>
+      <text class="all-income">{{item.incomeText}}</text>
+    </view>
+  </view>
+</view>

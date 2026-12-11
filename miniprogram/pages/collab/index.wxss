@@ -1,0 +1,16 @@
+.member-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20rpx 0;
+  border-bottom: 1rpx solid #eef1f5;
+}
+
+.member-row:last-child {
+  border-bottom: none;
+}
+
+.tip {
+  margin-top: 16rpx;
+  text-align: center;
+}

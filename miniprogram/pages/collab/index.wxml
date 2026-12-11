@@ -1,0 +1,34 @@
+<view class="page">
+  <view wx:if="{{loading}}" class="loading">加载中...</view>
+
+  <view class="card" wx:if="{{workspace}}">
+    <view class="section-title">{{workspace.name}}</view>
+    <view class="muted">我的角色：{{roleLabel}}</view>
+  </view>
+
+  <view class="card">
+    <view class="section-title">成员</view>
+    <view class="member-row" wx:for="{{workspace.members}}" wx:key="userId">
+      <view>
+        <view>{{item.nickname || ('用户' + item.userId)}}</view>
+        <view class="muted">{{item.role === 'OWNER' ? '管理员' : '成员'}}</view>
+      </view>
+      <button
+        wx:if="{{isOwner && item.role !== 'OWNER'}}"
+        class="btn btn-danger btn-sm"
+        data-id="{{item.userId}}"
+        bindtap="onRemove"
+      >移除</button>
+    </view>
+  </view>
+
+  <view class="card" wx:if="{{isOwner}}">
+    <button class="btn btn-primary btn-block" open-type="share" loading="{{inviting}}">邀请成员</button>
+    <view class="muted tip">点击后选择微信好友分享邀请卡片</view>
+  </view>
+
+  <view class="card" wx:if="{{!isOwner}}">
+    <button class="btn btn-danger btn-block" bindtap="onLeave">退出台账</button>
+    <view class="muted tip">退出后回到自己的台账，共享数据不受影响</view>
+  </view>
+</view>

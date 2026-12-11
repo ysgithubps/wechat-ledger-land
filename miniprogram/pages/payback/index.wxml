@@ -1,0 +1,57 @@
+<view class="page">
+  <view wx:if="{{loading}}" class="loading">正在读取云端数据...</view>
+  <view class="card count-card">
+    <view class="count-item">
+      <text class="count-value">{{rows.length}}</text>
+      <text class="count-label">房源</text>
+    </view>
+    <view class="count-item">
+      <text class="count-value green">{{paidCount}}</text>
+      <text class="count-label">已回本</text>
+    </view>
+    <view class="count-item">
+      <text class="count-value red">{{unpaidCount}}</text>
+      <text class="count-label">未回本</text>
+    </view>
+    <view class="count-item">
+      <text class="count-value gray">{{retiredCount}}</text>
+      <text class="count-label">已退租</text>
+    </view>
+  </view>
+
+  <view wx:if="{{rows.length === 0}}" class="card">
+    <view class="empty">暂无房源数据</view>
+  </view>
+
+  <block wx:for="{{rows}}" wx:key="houseCode">
+    <view wx:if="{{item.showDivider}}" class="list-divider">
+      <text class="list-divider-text">已退租房源 · {{retiredCount}} 套</text>
+      <view class="list-divider-line"></view>
+    </view>
+    <view class="card {{item.cardClass}}">
+      <view class="row between">
+        <view>
+          <view class="payback-title">{{item.houseName}}</view>
+          <view class="muted">投入 {{item.investmentText}}</view>
+        </view>
+        <view class="badges">
+          <text class="badge house-badge {{item.houseBadge}}">{{item.houseStatus}}</text>
+          <text class="badge {{item.badgeClass}}">{{item.paybackStatus}}</text>
+        </view>
+      </view>
+      <view class="progress-track">
+        <view class="progress-fill {{item.paybackStatus === '已回本' ? 'done' : ''}} {{item.isRetired ? 'is-retired' : ''}}" style="width:{{item.progressPct}}%"></view>
+      </view>
+      <view class="row between muted">
+        <text>回本进度 {{item.progressText}}</text>
+        <text>{{item.firstMonth}}</text>
+      </view>
+      <view class="payback-grid">
+        <view class="grid-item"><text class="grid-label">累计收入</text><text class="grid-value positive">{{item.incomeText}}</text></view>
+        <view class="grid-item"><text class="grid-label">累计支出</text><text class="grid-value">{{item.expenseText}}</text></view>
+        <view class="grid-item"><text class="grid-label">累计利润</text><text class="grid-value {{item.profitClass}}">{{item.profitText}}</text></view>
+        <view class="grid-item"><text class="grid-label">总结余</text><text class="grid-value {{item.profitClass}}">{{item.surplusText}}</text></view>
+      </view>
+    </view>
+  </block>
+</view>

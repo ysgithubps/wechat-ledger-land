@@ -1,0 +1,186 @@
+page {
+  background: #f5f7fa;
+  color: #1f2d3d;
+  font-size: 28rpx;
+  line-height: 1.5;
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", sans-serif;
+}
+
+.page {
+  padding: 24rpx 24rpx 60rpx;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 12rpx;
+  padding: 24rpx;
+  margin-bottom: 20rpx;
+  box-shadow: 0 2rpx 10rpx rgba(31, 45, 61, 0.05);
+}
+
+.section-title {
+  font-size: 30rpx;
+  font-weight: 600;
+  margin-bottom: 18rpx;
+}
+
+.muted {
+  color: #7b8794;
+  font-size: 24rpx;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+}
+
+.between {
+  justify-content: space-between;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10rpx;
+  font-size: 28rpx;
+  padding: 18rpx 30rpx;
+  border: none;
+  line-height: 1.2;
+}
+
+button::after {
+  border: none;
+}
+
+.btn-primary {
+  background: #1668dc;
+  color: #ffffff;
+}
+
+.btn-ghost {
+  background: #eef3fc;
+  color: #1668dc;
+}
+
+.btn-danger {
+  background: #fdeaea;
+  color: #d93025;
+}
+
+.btn-block {
+  display: flex;
+  width: 100%;
+}
+
+.btn-sm {
+  padding: 12rpx 20rpx;
+  font-size: 24rpx;
+  border-radius: 8rpx;
+}
+
+.field {
+  margin-bottom: 24rpx;
+}
+
+.label {
+  display: block;
+  font-size: 26rpx;
+  color: #4a5768;
+  margin-bottom: 10rpx;
+}
+
+.field-hint {
+  font-size: 22rpx;
+  color: #8a94a6;
+  margin-top: 8rpx;
+  line-height: 1.5;
+}
+
+.field-hint.warning {
+  color: #b7791f;
+}
+
+.input,
+.picker-value,
+.textarea {
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 76rpx;
+  padding: 16rpx 20rpx;
+  background: #f7f9fc;
+  border: 1rpx solid #e3e8ef;
+  border-radius: 10rpx;
+  font-size: 28rpx;
+}
+
+.textarea {
+  min-height: 140rpx;
+}
+
+.badge {
+  display: inline-block;
+  padding: 4rpx 14rpx;
+  border-radius: 999rpx;
+  font-size: 22rpx;
+}
+
+.badge-green {
+  background: #e6f6ec;
+  color: #14804a;
+}
+
+.badge-red {
+  background: #fdeaea;
+  color: #d93025;
+}
+
+.badge-blue {
+  background: #e8f0fe;
+  color: #1668dc;
+}
+
+.badge-gray {
+  background: #eef1f5;
+  color: #5b6675;
+}
+
+.empty {
+  text-align: center;
+  color: #8a94a6;
+  padding: 60rpx 0;
+}
+
+.loading {
+  text-align: center;
+  color: #8a94a6;
+  padding: 40rpx 0;
+  font-size: 26rpx;
+}
+
+.toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20rpx;
+}
+
+.seg {
+  display: inline-flex;
+  background: #e8edf4;
+  border-radius: 10rpx;
+  padding: 6rpx;
+}
+
+.seg-item {
+  padding: 12rpx 28rpx;
+  font-size: 26rpx;
+  color: #5b6675;
+  border-radius: 8rpx;
+}
+
+.seg-item.active {
+  background: #ffffff;
+  color: #1668dc;
+  font-weight: 600;
+}

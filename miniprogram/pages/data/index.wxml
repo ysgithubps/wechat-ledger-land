@@ -1,0 +1,21 @@
+<view class="page">
+  <view wx:if="{{loading}}" class="loading">正在读取云端数据...</view>
+  <view class="card">
+    <view class="section-title">云端数据</view>
+    <!-- <view class="env-line">后端地址：{{apiBase}}</view> -->
+    <view class="count-line">房源 {{houseCount}} · 收入 {{incomeCount}} 条 · 支出 {{expenseCount}} 条</view>
+    <!-- <view class="muted">数据保存在 Spring Boot + MySQL 后端。</view> -->
+  </view>
+
+  <view class="card">
+    <view class="section-title">备份与恢复</view>
+    <button class="btn btn-primary btn-block action-btn" bindtap="exportJson">导出 JSON 备份</button>
+    <button class="btn btn-ghost btn-block action-btn" bindtap="importJson">恢复 JSON 备份</button>
+    <view class="muted note">恢复备份会在现有数据上追加，不会覆盖旧记录。</view>
+  </view>
+
+  <view class="card">
+    <view class="section-title">危险操作</view>
+    <button class="btn btn-danger btn-block" bindtap="clearAll">清空全部数据</button>
+  </view>
+</view>

@@ -1,0 +1,54 @@
+{
+  "pages": [
+    "pages/dashboard/index",
+    "pages/income/index",
+    "pages/expense/index",
+    "pages/summary/index",
+    "pages/mine/index",
+    "pages/houses/index",
+    "pages/house-edit/index",
+    "pages/income-edit/index",
+    "pages/expense-edit/index",
+    "pages/payback/index",
+    "pages/data/index",
+    "pages/collab/index",
+    "pages/invite/index"
+  ],
+  "window": {
+    "navigationBarBackgroundColor": "#f5f7fa",
+    "navigationBarTitleText": "经营台账",
+    "navigationBarTextStyle": "black",
+    "backgroundColor": "#f5f7fa"
+  },
+  "tabBar": {
+    "color": "#8a94a6",
+    "selectedColor": "#1668dc",
+    "backgroundColor": "#ffffff",
+    "borderStyle": "black",
+    "list": [
+      {
+        "pagePath": "pages/dashboard/index",
+        "text": "看板"
+      },
+      {
+        "pagePath": "pages/income/index",
+        "text": "收入"
+      },
+      {
+        "pagePath": "pages/expense/index",
+        "text": "支出"
+      },
+      {
+        "pagePath": "pages/summary/index",
+        "text": "汇总"
+      },
+      {
+        "pagePath": "pages/mine/index",
+        "text": "我的"
+      }
+    ]
+  },
+  "style": "v2",
+  "lazyCodeLoading": "requiredComponents",
+  "sitemapLocation": "sitemap.json"
+}

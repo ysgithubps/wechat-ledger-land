@@ -1,0 +1,44 @@
+<view class="page">
+  <view wx:if="{{loading}}" class="loading">正在读取云端数据...</view>
+  <view class="filter-bar">
+    <picker class="filter-picker" mode="selector" range="{{monthOptions}}" value="{{monthIndex}}" bindchange="onMonthChange">
+      <view class="filter-value">{{monthOptions[monthIndex]}}</view>
+    </picker>
+    <picker class="filter-picker" mode="selector" range="{{houseOptions}}" value="{{houseIndex}}" bindchange="onHouseChange">
+      <view class="filter-value">{{houseOptions[houseIndex]}}</view>
+    </picker>
+  </view>
+  <picker class="filter-picker category-filter" mode="selector" range="{{categoryOptions}}" value="{{categoryIndex}}" bindchange="onCategoryChange">
+    <view class="filter-value">{{categoryOptions[categoryIndex]}}</view>
+  </picker>
+
+  <view class="card total-card">
+    <view class="total-label">筛选范围内合计支出</view>
+    <view class="total-value">{{totalText}}</view>
+    <view class="muted">共 {{count}} 条记录</view>
+  </view>
+
+  <view class="toolbar">
+    <view class="section-title">支出记录</view>
+    <button class="btn btn-primary btn-sm" bindtap="onAdd">新增支出</button>
+  </view>
+
+  <view wx:if="{{records.length === 0}}" class="card">
+    <view class="empty">暂无支出记录</view>
+  </view>
+
+  <view class="card record-card" wx:for="{{records}}" wx:key="id" data-id="{{item.id}}" bindtap="onTap">
+    <view class="row between">
+      <view>
+        <view class="record-title">{{item.houseName}}</view>
+        <view class="muted">{{item.monthLabel}}</view>
+      </view>
+      <view class="record-total {{item.amountClass}}">{{item.amountText}}</view>
+    </view>
+    <view class="record-detail">
+      <text class="badge badge-gray">{{item.category}}</text>
+    </view>
+    <view wx:if="{{item.notes}}" class="muted record-notes">{{item.notes}}</view>
+    <button class="btn btn-danger btn-sm" data-id="{{item.id}}" catchtap="onDelete">删除</button>
+  </view>
+</view>
